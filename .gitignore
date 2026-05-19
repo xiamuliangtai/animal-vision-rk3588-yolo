@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+*.log
+*.csv
+
+# Dataset / captured images / videos
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.mp4
+*.avi
+*.mov
+
+# Model files - do not upload large model binaries directly
+models/*.pt
+models/*.onnx
+models/*.rknn
+models/*.engine
+models/*.torchscript
+
+# Ultralytics outputs
+runs/
+
+# System / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary
+tmp/
+temp/
